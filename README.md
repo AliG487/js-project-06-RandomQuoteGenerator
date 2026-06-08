@@ -24,7 +24,7 @@ Display a random inspirational quote and author. Each time the user clicks a but
 
 ## 📸 Screenshots
 
-![Screenshot 1](img/Screenshot-1.png)
+![Screenshot 1](img/screenshot-1.png)
 
 ## 🚀 Quick Start
 
